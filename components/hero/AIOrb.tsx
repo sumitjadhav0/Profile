@@ -56,7 +56,7 @@ export default function AIOrb() {
           -inset-14
           rounded-full
           border
-          border-orange-400/15
+          border-indigo-400/25
           border-dashed
         "
         animate={{

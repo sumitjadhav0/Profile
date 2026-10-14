@@ -32,8 +32,8 @@ export default function CodeTerminal() {
       }}
       className="
         absolute
-        right-[-2%]
-        top-[34%]
+        right-0
+        top-[32%]
         z-40
         hidden
         w-64

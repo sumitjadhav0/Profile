@@ -12,20 +12,21 @@ export default function HeroVisual() {
       className="
         relative
         flex
-        min-h-[500px]
+        min-h-[380px]
+        sm:min-h-[460px]
+        lg:min-h-[580px]
+        xl:min-h-[640px]
+        w-full
+        max-w-xl
+        mx-auto
         items-center
         justify-center
-        lg:min-h-[650px]
       "
     >
       <NeuralNetwork />
-
       <AIOrb />
-
       <FloatingTech />
-
       <AIStatus />
-
       <CodeTerminal />
     </div>
   );

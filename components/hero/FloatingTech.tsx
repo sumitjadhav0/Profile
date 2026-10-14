@@ -5,23 +5,27 @@ import { motion } from "framer-motion";
 const technologies = [
   {
     name: "Python",
-    position: "left-[4%] top-[10%]",
-    color: "text-yellow-300",
+    position: "left-2 sm:left-6 top-[12%]",
+    badgeColor: "border-sky-400/30 text-sky-300 bg-sky-950/60",
+    dotColor: "bg-sky-400",
   },
   {
-    name: "AI",
-    position: "right-[5%] top-[8%]",
-    color: "text-cyan-300",
+    name: "Machine Learning",
+    position: "right-2 sm:right-6 top-[10%]",
+    badgeColor: "border-cyan-400/30 text-cyan-300 bg-cyan-950/60",
+    dotColor: "bg-cyan-400",
   },
   {
-    name: "ML",
-    position: "right-[1%] bottom-[30%]",
-    color: "text-purple-300",
+    name: "LangChain",
+    position: "right-2 sm:right-4 bottom-[25%]",
+    badgeColor: "border-indigo-400/30 text-indigo-300 bg-indigo-950/60",
+    dotColor: "bg-indigo-400",
   },
   {
-    name: "JS",
-    position: "left-[2%] bottom-[28%]",
-    color: "text-yellow-200",
+    name: "Next.js",
+    position: "left-2 sm:left-4 bottom-[25%]",
+    badgeColor: "border-white/20 text-white bg-slate-900/60",
+    dotColor: "bg-white",
   },
 ];
 
@@ -36,31 +40,30 @@ export default function FloatingTech() {
             ${tech.position}
             z-30
             flex
-            h-12
-            min-w-12
             items-center
-            justify-center
+            gap-1.5
             rounded-xl
             border
-            border-white/10
-            bg-slate-950/70
             px-3
-            text-[10px]
+            py-1.5
+            text-[11px]
             font-bold
             backdrop-blur-xl
-            ${tech.color}
+            shadow-[0_8px_20px_rgba(0,0,0,0.4)]
+            ${tech.badgeColor}
           `}
           animate={{
-            y: [0, -14, 0],
-            rotate: [0, index % 2 ? -4 : 4, 0],
+            y: [0, -10, 0],
+            rotate: [0, index % 2 === 0 ? -2 : 2, 0],
           }}
           transition={{
-            duration: 4 + index * 0.8,
+            duration: 4 + index * 0.7,
             repeat: Infinity,
             ease: "easeInOut",
           }}
         >
-          {tech.name}
+          <span className={`h-1.5 w-1.5 rounded-full ${tech.dotColor}`} />
+          <span>{tech.name}</span>
         </motion.div>
       ))}
     </>
